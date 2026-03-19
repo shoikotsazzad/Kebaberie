@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list:*)",
+      "Bash(npx sanity:*)",
+      "Bash(SANITY_TOKEN=skUyHlLCW9nvRU9KILNnKhc6CEgMZyuVYxAcLGYteQb3RirgUXLrMiWeIyNh8qUitxnZZHBhydBarpaYo85vOVkLgP2dHNpe6QRQuwpvb61z7wenr08ElJmvQzEnaqpE2BqjS9r3etAF85lQ0UufhkqlN9WHE644cc2NIQeIvWUif70zEeBP node scripts/seedSanity.mjs)",
+      "Bash(\"/Users/shoikotsazzad/Documents/Claude Code/kebaberie/.gitignore\":*)"
+    ]
+  }
+}
